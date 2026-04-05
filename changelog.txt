@@ -1,0 +1,38 @@
+This is Android 16 QPR2 with March 2026 security patches
+
+Project Matrixx v12.2.0 | UNOFFICIAL Release
+===========================================
+Device: Poco F5 Pro / Redmi K60 (mondrian)
+Build Date: 05/04/2026
+Build Type: UNOFFICIAL
+
+Notes:
+===========================================
+- Switched to EROFS file system for superior performance
+- Leica Camera and Dolby Atmos included by default
+- CLEAN FLASH IS MANDATORY (due to FS change from ext4)
+
+Device changes:
+===========================================
+- Base: Updated Vendor Security Patch to 2026-02-01
+- Base: Update proprietary blobs and build fingerprint to OS3.0.5.0.VMNMIXM
+- Kernel/FS: Migrated to EROFS (Faster system read speeds)
+- Camera: Integrated Leica Camera (fully functional)
+- Audio: Added Dolby Atmos support
+- SEPolicy: Fixed performance HAL denials (improved CPU scaling)
+- SEPolicy: Fixed Scoped Storage permissions for vold
+- SEPolicy: General stability improvements and log cleanup
+
+Notable ROM changes (v12.2.0):
+===========================================
+- Welcome to Project Matrixx v12.2.0 (Aurora)
+- Major overhaul: Fully rebased on LineageOS (shifted away from crDroid)
+- Improved overall system stability and maintainability
+- Synced with the latest Android 16 QPR2 source code
+- For full ROM-side changes and features, please check: https://t.me/projectmatrixx/1656
+
+Credits:
+===========================================
+- ProjectMatrixx Team — for the amazing ROM and features.
+- Special thanks to @ArianK16a , @Adrianyyyy for the main base of trees and kernel
+- Keosh2, DqrKnz, GR, xenogenxesys.
